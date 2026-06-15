@@ -1,4 +1,4 @@
-﻿ID;ID_Alerta;Fecha;Region;Provincia;Codigo de Canton;Canton;Alerta
+﻿id;id_alerta;fecha;region;provincia;cod_canton;canton;alerta
 1;001-2026;5/2/2026;Central;San José;101;San José;Verde
 2;001-2026;5/2/2026;Central;San José;102;Escazú;Verde
 3;001-2026;5/2/2026;Central;San José;103;Desamparados;Verde
