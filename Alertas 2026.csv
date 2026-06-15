@@ -1,0 +1,85 @@
+﻿ID;ID_Alerta;Fecha;Region;Provincia;Codigo de Canton;Canton;Alerta
+1;001-2026;5/2/2026;Central;San José;101;San José;Verde
+2;001-2026;5/2/2026;Central;San José;102;Escazú;Verde
+3;001-2026;5/2/2026;Central;San José;103;Desamparados;Verde
+4;001-2026;5/2/2026;Central;San José;104;Puriscal;Verde
+5;001-2026;5/2/2026;Central;San José;105;Tarrazú;Verde
+6;001-2026;5/2/2026;Central;San José;106;Aserrí;Verde
+7;001-2026;5/2/2026;Central;San José;107;Mora;Verde
+8;001-2026;5/2/2026;Central;San José;108;Goicoechea;Verde
+9;001-2026;5/2/2026;Central;San José;109;Santa Ana;Verde
+10;001-2026;5/2/2026;Central;San José;110;Alajuelita;Verde
+11;001-2026;5/2/2026;Central;San José;111;Vázquez de Coronado;Verde
+12;001-2026;5/2/2026;Central;San José;112;Acosta;Verde
+13;001-2026;5/2/2026;Central;San José;113;Tibás;Verde
+14;001-2026;5/2/2026;Central;San José;114;Moravia;Verde
+15;001-2026;5/2/2026;Central;San José;115;Montes de Oca;Verde
+16;001-2026;5/2/2026;Central;San José;116;Turrubares;Verde
+17;001-2026;5/2/2026;Central;San José;117;Dota;Verde
+18;001-2026;5/2/2026;Central;San José;118;Curridabat;Verde
+19;001-2026;5/2/2026;Pacífico Sur;San José;119;Pérez Zeledón;Sin Alerta
+20;001-2026;5/2/2026;Central;San José;120;León Cortés Castro;Verde
+21;001-2026;5/2/2026;Central;Alajuela;201;Alajuela;Verde
+22;001-2026;5/2/2026;Central;Alajuela;202;San Ramón;Verde
+23;001-2026;5/2/2026;Central;Alajuela;203;Grecia;Verde
+24;001-2026;5/2/2026;Pacífico Central;Alajuela;204;San Mateo;Sin Alerta
+25;001-2026;5/2/2026;Central;Alajuela;205;Atenas;Verde
+26;001-2026;5/2/2026;Central;Alajuela;206;Naranjo;Verde
+27;001-2026;5/2/2026;Central;Alajuela;207;Palmares;Verde
+28;001-2026;5/2/2026;Central;Alajuela;208;Poás;Verde
+29;001-2026;5/2/2026;Pacífico Central;Alajuela;209;Orotina;Sin Alerta
+30;001-2026;5/2/2026;Norte;Alajuela;210;San Carlos;Verde
+31;001-2026;5/2/2026;Central;Alajuela;211;Zarcero;Verde
+32;001-2026;5/2/2026;Central;Alajuela;212;Sarchí;Verde
+33;001-2026;5/2/2026;Norte;Alajuela;213;Upala;Verde
+34;001-2026;5/2/2026;Norte;Alajuela;214;Los Chiles;Verde
+35;001-2026;5/2/2026;Norte;Alajuela;215;Guatuso;Verde
+36;001-2026;5/2/2026;Norte;Alajuela;216;Río Cuarto;Verde
+37;001-2026;5/2/2026;Central;Cartago;301;Cartago;Verde
+38;001-2026;5/2/2026;Central;Cartago;302;Paraíso;Verde
+39;001-2026;5/2/2026;Central;Cartago;303;La Unión;Verde
+40;001-2026;5/2/2026;Central;Cartago;304;Jiménez;Verde
+41;001-2026;5/2/2026;Central;Cartago;305;Turrialba;Verde
+42;001-2026;5/2/2026;Central;Cartago;306;Alvarado;Verde
+43;001-2026;5/2/2026;Central;Cartago;307;Oreamuno;Verde
+44;001-2026;5/2/2026;Central;Cartago;308;El Guarco;Verde
+45;001-2026;5/2/2026;Central;Heredia;401;Heredia;Verde
+46;001-2026;5/2/2026;Central;Heredia;402;Barva;Verde
+47;001-2026;5/2/2026;Central;Heredia;403;Santo Domingo;Verde
+48;001-2026;5/2/2026;Central;Heredia;404;Santa Bárbara;Verde
+49;001-2026;5/2/2026;Central;Heredia;405;San Rafael;Verde
+50;001-2026;5/2/2026;Central;Heredia;406;San Isidro;Verde
+51;001-2026;5/2/2026;Central;Heredia;407;Belén;Verde
+52;001-2026;5/2/2026;Central;Heredia;408;Flores;Verde
+53;001-2026;5/2/2026;Central;Heredia;409;San Pablo;Verde
+54;001-2026;5/2/2026;Norte;Heredia;410;Sarapiquí;Verde
+55;001-2026;5/2/2026;Pacífico Norte;Guanacaste;501;Liberia;Verde
+56;001-2026;5/2/2026;Pacífico Norte;Guanacaste;502;Nicoya;Verde
+57;001-2026;5/2/2026;Pacífico Norte;Guanacaste;503;Santa Cruz;Verde
+58;001-2026;5/2/2026;Pacífico Norte;Guanacaste;504;Bagaces;Verde
+59;001-2026;5/2/2026;Pacífico Norte;Guanacaste;505;Carrillo;Verde
+60;001-2026;5/2/2026;Pacífico Norte;Guanacaste;506;Cañas;Verde
+61;001-2026;5/2/2026;Pacífico Norte;Guanacaste;507;Abangares;Verde
+62;001-2026;5/2/2026;Pacífico Norte;Guanacaste;508;Tilarán;Verde
+63;001-2026;5/2/2026;Pacífico Norte;Guanacaste;509;Nandayure;Verde
+64;001-2026;5/2/2026;Pacífico Norte;Guanacaste;510;La Cruz;Verde
+65;001-2026;5/2/2026;Pacífico Norte;Guanacaste;511;Hojancha;Verde
+66;001-2026;5/2/2026;Pacífico Central;Puntarenas;601;Puntarenas;Sin Alerta
+67;001-2026;5/2/2026;Pacífico Central;Puntarenas;602;Esparza;Sin Alerta
+68;001-2026;5/2/2026;Pacífico Sur;Puntarenas;603;Buenos Aires;Sin Alerta
+69;001-2026;5/2/2026;Pacífico Central;Puntarenas;604;Montes de Oro;Sin Alerta
+70;001-2026;5/2/2026;Pacífico Central;Puntarenas;605;Osa;Sin Alerta
+71;001-2026;5/2/2026;Pacífico Central;Puntarenas;606;Quepos;Sin Alerta
+72;001-2026;5/2/2026;Pacífico Sur;Puntarenas;607;Golfito;Sin Alerta
+73;001-2026;5/2/2026;Pacífico Sur;Puntarenas;608;Coto Brus;Sin Alerta
+74;001-2026;5/2/2026;Pacífico Central;Puntarenas;609;Parrita;Sin Alerta
+75;001-2026;5/2/2026;Pacífico Sur;Puntarenas;610;Corredores;Sin Alerta
+76;001-2026;5/2/2026;Pacífico Central;Puntarenas;611;Garabito;Sin Alerta
+77;001-2026;5/2/2026;Pacífico Central;Puntarenas;612;Monteverde;Sin Alerta
+78;001-2026;5/2/2026;Pacífico Sur;Puntarenas;613;Puerto Jiménez;Sin Alerta
+79;001-2026;5/2/2026;Caribe;Limón;701;Limón;Verde
+80;001-2026;5/2/2026;Caribe;Limón;702;Pococí;Verde
+81;001-2026;5/2/2026;Caribe;Limón;703;Siquirres;Verde
+82;001-2026;5/2/2026;Caribe;Limón;704;Talamanca;Verde
+83;001-2026;5/2/2026;Caribe;Limón;705;Matina;Verde
+84;001-2026;5/2/2026;Caribe;Limón;706;Guácimo;Verde
