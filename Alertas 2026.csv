@@ -83,3 +83,171 @@
 82;001-2026;5/2/2026;Caribe;Limón;704;Talamanca;Verde
 83;001-2026;5/2/2026;Caribe;Limón;705;Matina;Verde
 84;001-2026;5/2/2026;Caribe;Limón;706;Guácimo;Verde
+85;002-2026;16/2/2026;Central;San José;101;San José;Sin Alerta
+86;002-2026;16/2/2026;Central;San José;102;Escazú;Sin Alerta
+87;002-2026;16/2/2026;Central;San José;103;Desamparados;Sin Alerta
+88;002-2026;16/2/2026;Central;San José;104;Puriscal;Sin Alerta
+89;002-2026;16/2/2026;Central;San José;105;Tarrazú;Sin Alerta
+90;002-2026;16/2/2026;Central;San José;106;Aserrí;Sin Alerta
+91;002-2026;16/2/2026;Central;San José;107;Mora;Sin Alerta
+92;002-2026;16/2/2026;Central;San José;108;Goicoechea;Sin Alerta
+93;002-2026;16/2/2026;Central;San José;109;Santa Ana;Sin Alerta
+94;002-2026;16/2/2026;Central;San José;110;Alajuelita;Sin Alerta
+95;002-2026;16/2/2026;Central;San José;111;Vázquez de Coronado;Sin Alerta
+96;002-2026;16/2/2026;Central;San José;112;Acosta;Sin Alerta
+97;002-2026;16/2/2026;Central;San José;113;Tibás;Sin Alerta
+98;002-2026;16/2/2026;Central;San José;114;Moravia;Sin Alerta
+99;002-2026;16/2/2026;Central;San José;115;Montes de Oca;Sin Alerta
+100;002-2026;16/2/2026;Central;San José;116;Turrubares;Sin Alerta
+101;002-2026;16/2/2026;Central;San José;117;Dota;Sin Alerta
+102;002-2026;16/2/2026;Central;San José;118;Curridabat;Sin Alerta
+103;002-2026;16/2/2026;Pacífico Sur;San José;119;Pérez Zeledón;Sin Alerta
+104;002-2026;16/2/2026;Central;San José;120;León Cortés Castro;Sin Alerta
+105;002-2026;16/2/2026;Central;Alajuela;201;Alajuela;Sin Alerta
+106;002-2026;16/2/2026;Central;Alajuela;202;San Ramón;Sin Alerta
+107;002-2026;16/2/2026;Central;Alajuela;203;Grecia;Sin Alerta
+108;002-2026;16/2/2026;Pacífico Central;Alajuela;204;San Mateo;Sin Alerta
+109;002-2026;16/2/2026;Central;Alajuela;205;Atenas;Sin Alerta
+110;002-2026;16/2/2026;Central;Alajuela;206;Naranjo;Sin Alerta
+111;002-2026;16/2/2026;Central;Alajuela;207;Palmares;Sin Alerta
+112;002-2026;16/2/2026;Central;Alajuela;208;Poás;Sin Alerta
+113;002-2026;16/2/2026;Pacífico Central;Alajuela;209;Orotina;Sin Alerta
+114;002-2026;16/2/2026;Norte;Alajuela;210;San Carlos;Sin Alerta
+115;002-2026;16/2/2026;Central;Alajuela;211;Zarcero;Sin Alerta
+116;002-2026;16/2/2026;Central;Alajuela;212;Sarchí;Sin Alerta
+117;002-2026;16/2/2026;Norte;Alajuela;213;Upala;Sin Alerta
+118;002-2026;16/2/2026;Norte;Alajuela;214;Los Chiles;Sin Alerta
+119;002-2026;16/2/2026;Norte;Alajuela;215;Guatuso;Sin Alerta
+120;002-2026;16/2/2026;Norte;Alajuela;216;Río Cuarto;Sin Alerta
+121;002-2026;16/2/2026;Central;Cartago;301;Cartago;Sin Alerta
+122;002-2026;16/2/2026;Central;Cartago;302;Paraíso;Sin Alerta
+123;002-2026;16/2/2026;Central;Cartago;303;La Unión;Sin Alerta
+124;002-2026;16/2/2026;Central;Cartago;304;Jiménez;Sin Alerta
+125;002-2026;16/2/2026;Central;Cartago;305;Turrialba;Sin Alerta
+126;002-2026;16/2/2026;Central;Cartago;306;Alvarado;Sin Alerta
+127;002-2026;16/2/2026;Central;Cartago;307;Oreamuno;Sin Alerta
+128;002-2026;16/2/2026;Central;Cartago;308;El Guarco;Sin Alerta
+129;002-2026;16/2/2026;Central;Heredia;401;Heredia;Sin Alerta
+130;002-2026;16/2/2026;Central;Heredia;402;Barva;Sin Alerta
+131;002-2026;16/2/2026;Central;Heredia;403;Santo Domingo;Sin Alerta
+132;002-2026;16/2/2026;Central;Heredia;404;Santa Bárbara;Sin Alerta
+133;002-2026;16/2/2026;Central;Heredia;405;San Rafael;Sin Alerta
+134;002-2026;16/2/2026;Central;Heredia;406;San Isidro;Sin Alerta
+135;002-2026;16/2/2026;Central;Heredia;407;Belén;Sin Alerta
+136;002-2026;16/2/2026;Central;Heredia;408;Flores;Sin Alerta
+137;002-2026;16/2/2026;Central;Heredia;409;San Pablo;Sin Alerta
+138;002-2026;16/2/2026;Norte;Heredia;410;Sarapiquí;Sin Alerta
+139;002-2026;16/2/2026;Pacífico Norte;Guanacaste;501;Liberia;Sin Alerta
+140;002-2026;16/2/2026;Pacífico Norte;Guanacaste;502;Nicoya;Sin Alerta
+141;002-2026;16/2/2026;Pacífico Norte;Guanacaste;503;Santa Cruz;Sin Alerta
+142;002-2026;16/2/2026;Pacífico Norte;Guanacaste;504;Bagaces;Sin Alerta
+143;002-2026;16/2/2026;Pacífico Norte;Guanacaste;505;Carrillo;Sin Alerta
+144;002-2026;16/2/2026;Pacífico Norte;Guanacaste;506;Cañas;Sin Alerta
+145;002-2026;16/2/2026;Pacífico Norte;Guanacaste;507;Abangares;Sin Alerta
+146;002-2026;16/2/2026;Pacífico Norte;Guanacaste;508;Tilarán;Sin Alerta
+147;002-2026;16/2/2026;Pacífico Norte;Guanacaste;509;Nandayure;Sin Alerta
+148;002-2026;16/2/2026;Pacífico Norte;Guanacaste;510;La Cruz;Sin Alerta
+149;002-2026;16/2/2026;Pacífico Norte;Guanacaste;511;Hojancha;Sin Alerta
+150;002-2026;16/2/2026;Pacífico Central;Puntarenas;601;Puntarenas;Sin Alerta
+151;002-2026;16/2/2026;Pacífico Central;Puntarenas;602;Esparza;Sin Alerta
+152;002-2026;16/2/2026;Pacífico Sur;Puntarenas;603;Buenos Aires;Sin Alerta
+153;002-2026;16/2/2026;Pacífico Central;Puntarenas;604;Montes de Oro;Sin Alerta
+154;002-2026;16/2/2026;Pacífico Central;Puntarenas;605;Osa;Sin Alerta
+155;002-2026;16/2/2026;Pacífico Central;Puntarenas;606;Quepos;Sin Alerta
+156;002-2026;16/2/2026;Pacífico Sur;Puntarenas;607;Golfito;Sin Alerta
+157;002-2026;16/2/2026;Pacífico Sur;Puntarenas;608;Coto Brus;Sin Alerta
+158;002-2026;16/2/2026;Pacífico Central;Puntarenas;609;Parrita;Sin Alerta
+159;002-2026;16/2/2026;Pacífico Sur;Puntarenas;610;Corredores;Sin Alerta
+160;002-2026;16/2/2026;Pacífico Central;Puntarenas;611;Garabito;Sin Alerta
+161;002-2026;16/2/2026;Pacífico Central;Puntarenas;612;Monteverde;Sin Alerta
+162;002-2026;16/2/2026;Pacífico Sur;Puntarenas;613;Puerto Jiménez;Sin Alerta
+163;002-2026;16/2/2026;Caribe;Limón;701;Limón;Sin Alerta
+164;002-2026;16/2/2026;Caribe;Limón;702;Pococí;Sin Alerta
+165;002-2026;16/2/2026;Caribe;Limón;703;Siquirres;Sin Alerta
+166;002-2026;16/2/2026;Caribe;Limón;704;Talamanca;Sin Alerta
+167;002-2026;16/2/2026;Caribe;Limón;705;Matina;Sin Alerta
+168;002-2026;16/2/2026;Caribe;Limón;706;Guácimo;Sin Alerta
+169;004-2026;20/5/2026;Central;San José;101;San José;Sin Alerta
+170;004-2026;20/5/2026;Central;San José;102;Escazú;Sin Alerta
+171;004-2026;20/5/2026;Central;San José;103;Desamparados;Sin Alerta
+172;004-2026;20/5/2026;Central;San José;104;Puriscal;Sin Alerta
+173;004-2026;20/5/2026;Central;San José;105;Tarrazú;Sin Alerta
+174;004-2026;20/5/2026;Central;San José;106;Aserrí;Sin Alerta
+175;004-2026;20/5/2026;Central;San José;107;Mora;Sin Alerta
+176;004-2026;20/5/2026;Central;San José;108;Goicoechea;Sin Alerta
+177;004-2026;20/5/2026;Central;San José;109;Santa Ana;Sin Alerta
+178;004-2026;20/5/2026;Central;San José;110;Alajuelita;Sin Alerta
+179;004-2026;20/5/2026;Central;San José;111;Vázquez de Coronado;Sin Alerta
+180;004-2026;20/5/2026;Central;San José;112;Acosta;Sin Alerta
+181;004-2026;20/5/2026;Central;San José;113;Tibás;Sin Alerta
+182;004-2026;20/5/2026;Central;San José;114;Moravia;Sin Alerta
+183;004-2026;20/5/2026;Central;San José;115;Montes de Oca;Sin Alerta
+184;004-2026;20/5/2026;Central;San José;116;Turrubares;Sin Alerta
+185;004-2026;20/5/2026;Central;San José;117;Dota;Sin Alerta
+186;004-2026;20/5/2026;Central;San José;118;Curridabat;Sin Alerta
+187;004-2026;20/5/2026;Pacífico Sur;San José;119;Pérez Zeledón;Sin Alerta
+188;004-2026;20/5/2026;Central;San José;120;León Cortés Castro;Sin Alerta
+189;004-2026;20/5/2026;Central;Alajuela;201;Alajuela;Sin Alerta
+190;004-2026;20/5/2026;Central;Alajuela;202;San Ramón;Sin Alerta
+191;004-2026;20/5/2026;Central;Alajuela;203;Grecia;Sin Alerta
+192;004-2026;20/5/2026;Pacífico Central;Alajuela;204;San Mateo;Sin Alerta
+193;004-2026;20/5/2026;Central;Alajuela;205;Atenas;Sin Alerta
+194;004-2026;20/5/2026;Central;Alajuela;206;Naranjo;Sin Alerta
+195;004-2026;20/5/2026;Central;Alajuela;207;Palmares;Sin Alerta
+196;004-2026;20/5/2026;Central;Alajuela;208;Poás;Sin Alerta
+197;004-2026;20/5/2026;Pacífico Central;Alajuela;209;Orotina;Sin Alerta
+198;004-2026;20/5/2026;Norte;Alajuela;210;San Carlos;Sin Alerta
+199;004-2026;20/5/2026;Central;Alajuela;211;Zarcero;Sin Alerta
+200;004-2026;20/5/2026;Central;Alajuela;212;Sarchí;Sin Alerta
+201;004-2026;20/5/2026;Norte;Alajuela;213;Upala;Sin Alerta
+202;004-2026;20/5/2026;Norte;Alajuela;214;Los Chiles;Sin Alerta
+203;004-2026;20/5/2026;Norte;Alajuela;215;Guatuso;Sin Alerta
+204;004-2026;20/5/2026;Norte;Alajuela;216;Río Cuarto;Sin Alerta
+205;004-2026;20/5/2026;Central;Cartago;301;Cartago;Sin Alerta
+206;004-2026;20/5/2026;Central;Cartago;302;Paraíso;Sin Alerta
+207;004-2026;20/5/2026;Central;Cartago;303;La Unión;Sin Alerta
+208;004-2026;20/5/2026;Central;Cartago;304;Jiménez;Sin Alerta
+209;004-2026;20/5/2026;Central;Cartago;305;Turrialba;Verde
+210;004-2026;20/5/2026;Central;Cartago;306;Alvarado;Sin Alerta
+211;004-2026;20/5/2026;Central;Cartago;307;Oreamuno;Sin Alerta
+212;004-2026;20/5/2026;Central;Cartago;308;El Guarco;Sin Alerta
+213;004-2026;20/5/2026;Central;Heredia;401;Heredia;Sin Alerta
+214;004-2026;20/5/2026;Central;Heredia;402;Barva;Sin Alerta
+215;004-2026;20/5/2026;Central;Heredia;403;Santo Domingo;Sin Alerta
+216;004-2026;20/5/2026;Central;Heredia;404;Santa Bárbara;Sin Alerta
+217;004-2026;20/5/2026;Central;Heredia;405;San Rafael;Sin Alerta
+218;004-2026;20/5/2026;Central;Heredia;406;San Isidro;Sin Alerta
+219;004-2026;20/5/2026;Central;Heredia;407;Belén;Sin Alerta
+220;004-2026;20/5/2026;Central;Heredia;408;Flores;Sin Alerta
+221;004-2026;20/5/2026;Central;Heredia;409;San Pablo;Sin Alerta
+222;004-2026;20/5/2026;Norte;Heredia;410;Sarapiquí;Verde
+223;004-2026;20/5/2026;Pacífico Norte;Guanacaste;501;Liberia;Sin Alerta
+224;004-2026;20/5/2026;Pacífico Norte;Guanacaste;502;Nicoya;Sin Alerta
+225;004-2026;20/5/2026;Pacífico Norte;Guanacaste;503;Santa Cruz;Sin Alerta
+226;004-2026;20/5/2026;Pacífico Norte;Guanacaste;504;Bagaces;Sin Alerta
+227;004-2026;20/5/2026;Pacífico Norte;Guanacaste;505;Carrillo;Sin Alerta
+228;004-2026;20/5/2026;Pacífico Norte;Guanacaste;506;Cañas;Sin Alerta
+229;004-2026;20/5/2026;Pacífico Norte;Guanacaste;507;Abangares;Sin Alerta
+230;004-2026;20/5/2026;Pacífico Norte;Guanacaste;508;Tilarán;Sin Alerta
+231;004-2026;20/5/2026;Pacífico Norte;Guanacaste;509;Nandayure;Sin Alerta
+232;004-2026;20/5/2026;Pacífico Norte;Guanacaste;510;La Cruz;Sin Alerta
+233;004-2026;20/5/2026;Pacífico Norte;Guanacaste;511;Hojancha;Sin Alerta
+234;004-2026;20/5/2026;Pacífico Central;Puntarenas;601;Puntarenas;Sin Alerta
+235;004-2026;20/5/2026;Pacífico Central;Puntarenas;602;Esparza;Sin Alerta
+236;004-2026;20/5/2026;Pacífico Sur;Puntarenas;603;Buenos Aires;Sin Alerta
+237;004-2026;20/5/2026;Pacífico Central;Puntarenas;604;Montes de Oro;Sin Alerta
+238;004-2026;20/5/2026;Pacífico Central;Puntarenas;605;Osa;Sin Alerta
+239;004-2026;20/5/2026;Pacífico Central;Puntarenas;606;Quepos;Sin Alerta
+240;004-2026;20/5/2026;Pacífico Sur;Puntarenas;607;Golfito;Sin Alerta
+241;004-2026;20/5/2026;Pacífico Sur;Puntarenas;608;Coto Brus;Sin Alerta
+242;004-2026;20/5/2026;Pacífico Central;Puntarenas;609;Parrita;Sin Alerta
+243;004-2026;20/5/2026;Pacífico Sur;Puntarenas;610;Corredores;Sin Alerta
+244;004-2026;20/5/2026;Pacífico Central;Puntarenas;611;Garabito;Sin Alerta
+245;004-2026;20/5/2026;Pacífico Central;Puntarenas;612;Monteverde;Sin Alerta
+246;004-2026;20/5/2026;Pacífico Sur;Puntarenas;613;Puerto Jiménez;Sin Alerta
+247;004-2026;20/5/2026;Caribe;Limón;701;Limón;Verde
+248;004-2026;20/5/2026;Caribe;Limón;702;Pococí;Verde
+249;004-2026;20/5/2026;Caribe;Limón;703;Siquirres;Verde
+250;004-2026;20/5/2026;Caribe;Limón;704;Talamanca;Verde
+251;004-2026;20/5/2026;Caribe;Limón;705;Matina;Verde
+252;004-2026;20/5/2026;Caribe;Limón;706;Guácimo;Verde
